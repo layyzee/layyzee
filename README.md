@@ -55,117 +55,42 @@
 
 ---
 
-### 💡 The Hybrid Edge: Agile Leadership meets Systems Engineering
+### Verified Delivery Impact
 
-I bridge the gap between **high-velocity Agile Delivery** and **hands-on Full-Stack & AI Systems Engineering**. 
-
-While traditional agile delivery relies heavily on static boards and manual ceremony facilitation, I build **custom real-time collaborative workspaces, multi-agent AI systems, and reverse-engineered developer tools** that eliminate team friction at the source and accelerate release cycles.
-
-```text
-  ┌─────────────────────────────────┐       ┌─────────────────────────────────┐
-  │     Agile Delivery & Coaching   │       │   Full-Stack & AI Engineering   │
-  │  • SAFe® 6 SSM & CSM® Leadership│       │  • React 18, Vite & Tailwind    │
-  │  • Ceremony Cycle Optimization  │ ──+── │  • Real-Time WebSockets & SSE   │
-  │  • JIRA RFC 4180 Automation     │   │   │  • Local Sovereign AI (Ollama)  │
-  │  • INVEST / Gherkin Criteria    │   │   │  • Multi-Agent Browser Systems  │
-  └─────────────────────────────────┘   │   └─────────────────────────────────┘
-                                        ▼
-                   High-Velocity, Predictable Product Delivery
-```
-
-- 🎯 **Agile Orchestration:** 7.8+ years leading cross-functional squads, standardizing DoR/DoD quality gates, streamlining PI Planning, and driving psychological safety.
-- ⚡ **Real-Time Collaboration:** Architecting low-latency canvas applications with live multi-user WebSocket state synchronization and zero cognitive anchoring.
-- 🤖 **Zero-Cost Sovereign AI:** Designing local, privacy-first AI developer agents using DeepSeek, Ollama, and OpenRouter without recurring subscription costs.
-- 🔬 **Forensics & Systems Analysis:** Reverse-engineering native binaries and web bundles with REA (Reverse Engineer Anything) to deconstruct cutting-edge software architecture.
+| Metric | Outcome | Context |
+| :--- | :--- | :--- |
+| **Sprint Predictability** | **68% → 88%+** | MITS Global (3 concurrent UK BFSI squads, 25+ engineers) |
+| **Blocker Resolution** | **-40% impediments** | 95%+ cleared within 48-hour RAID SLA |
+| **Planning Overhead** | **-30% faster** | Automated Jira DoR / DoD workflow gates |
+| **Enterprise Scaling** | **10-Team ART** | Incedo / Verizon 2× PI Planning across 5 dependent squads |
 
 ---
 
-### 🌟 Featured Flagship Projects
+### Production Systems & Open-Source Tools
 
 <table>
-  <!-- ROW 1: DiaStudio & BalaBoard -->
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🔮 Dia Studio</h3>
-      <p align="center">
-        <b>Reconstructed AI Browser & Multi-Agent Workstation</b><br/>
-        <i>React 18 • Node.js • WebSockets • OpenRouter Free • REA Forensics</i>
-      </p>
-      <p>
-        A production-ready open reconstruction of The Browser Company's <b>Dia Browser</b>, reverse-engineered from macOS ARM64 binaries and bundle resources.
-      </p>
-      <ul>
-        <li><b>Autonomous DOM Element Numbering:</b> Numbered web elements enabling precision <code>browser-use</code> agent automation.</li>
-        <li><b>1-Click "Push to Jira":</b> Automatically compiles active tabs into SAFe 6.0 User Stories with downloadable RFC 4180 CSVs.</li>
-        <li><b>SlideKit & ReportKit:</b> Generates self-contained interactive 16:9 presentation slide decks and executive memos.</li>
-        <li><b>Multi-Agent Swarm:</b> Coordinates 6 specialized subagents (Clia Brief, Desk Workflow, Agile Copilot, SlideKit, Meeting Watcher, Web Agent).</li>
-      </ul>
-      <p align="center">
-        <a href="https://diastudio.onrender.com"><b>🚀 Launch Live App</b></a> • 
-        <a href="https://github.com/layyzee/DiaStudio"><b>⭐ View Source</b></a>
-      </p>
+      <h4><a href="https://apex-agile.vercel.app">Apex Agile</a> · <sub>Next.js 16 · SQLite</sub></h4>
+      <p>Sub-50ms local-first Jira alternative built for calm 12-minute standups, 3-tier hierarchy, JQL filtering, and 1-click CAB release notes.</p>
+      <a href="https://layyzee.github.io/projects/apex-agile.html">Case Study</a> · <a href="https://apex-agile.vercel.app">Live App</a> · <a href="https://github.com/layyzee/apex-agile">Source</a>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🎨 BalaBoard</h3>
-      <p align="center">
-        <b>Miro-Inspired Real-Time Agile Retrospective Whiteboard</b><br/>
-        <i>React 18 • WebSockets • Tailwind CSS 3.4 • Vite 5 • Render</i>
-      </p>
-      <p>
-        A modern, zero-cost collaborative retrospective whiteboard designed to eliminate cognitive bias and spark honest agile reflections.
-      </p>
-      <ul>
-        <li><b>Private Reflection Mode:</b> Blurs team cards during initial ideation to prevent early cognitive anchoring.</li>
-        <li><b>Real-Time Multiplayer:</b> Live multi-user cursor tracking, synchronized panning/zooming, and dot-voting leaderboards.</li>
-        <li><b>12 Agile Templates:</b> Mad Sad Glad, Start Stop Continue, Sailboat, 4Ls, DAKO, and Starfish.</li>
-        <li><b>AI & Lo-Fi Focus:</b> Built-in offline AI card clustering, action items drawer, and ambient lo-fi audio.</li>
-      </ul>
-      <p align="center">
-        <a href="https://balaboard.onrender.com"><b>🚀 Launch Live App</b></a> • 
-        <a href="https://github.com/layyzee/balaboard"><b>⭐ View Source</b></a>
-      </p>
+      <h4><a href="https://layyzee.github.io/scrum-master-career-portal/specforge/">SpecForge AI Studio</a> · <sub>React 19 · BDD</sub></h4>
+      <p>Catches ambiguous backlog tickets before sprint planning by scoring INVEST readiness (94/100) and generating Gherkin test suites.</p>
+      <a href="https://layyzee.github.io/projects/specforge.html">Case Study</a> · <a href="https://layyzee.github.io/scrum-master-career-portal/specforge/">Live Studio</a> · <a href="https://github.com/layyzee/scrum-master-career-portal">Source</a>
     </td>
   </tr>
-
-  <!-- ROW 2: Agile Playbook & BalaGPT -->
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">📘 Balaji Agile Playbook & Career Hub</h3>
-      <p align="center">
-        <b>AI-Powered Agile Delivery Playbook & Command Center</b><br/>
-        <i>GitHub Pages • Antigravity Skills • RFC 4180 JIRA Standards</i>
-      </p>
-      <p>
-        A published end-to-end delivery framework and professional productivity workbench bridging modern AI prompt engineering with enterprise Scrum operations.
-      </p>
-      <ul>
-        <li><b>Sprint Efficiency:</b> Saves 3–4 hours per sprint with automated DoR/DoD quality gates and Gherkin scenario generators.</li>
-        <li><b>STAR Resolution Engine:</b> Systematic behavioral frameworks covering all 8 core Scrum lifecycle phases.</li>
-        <li><b>Live Application Portal:</b> Filterable command center with tracking across global remote job markets.</li>
-      </ul>
-      <p align="center">
-        <a href="https://layyzee.github.io/balaji-agile-playbook/"><b>📘 Open Playbook</b></a> • 
-        <a href="https://layyzee.github.io/scrum-master-career-portal/"><b>🌐 Career Hub</b></a> • 
-        <a href="https://github.com/layyzee/balaji-agile-playbook"><b>⭐ View Source</b></a>
-      </p>
+      <h4><a href="https://layyzee.github.io/scrum-master-career-portal/retro-studio/">BalaBoard Retro Studio</a> · <sub>React 19 · WebSockets</sub></h4>
+      <p>Real-time retrospective whiteboard with 12 agile formats, blind card reflection to prevent anchoring, dot voting, and Jira CSV export.</p>
+      <a href="https://layyzee.github.io/scrum-master-career-portal/retro-studio/">Live App</a> · <a href="https://github.com/layyzee/balaboard">Source</a>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🤖 BalaGPT (chatgpt-web)</h3>
-      <p align="center">
-        <b>Full-Stack ChatGPT Clone with 100% Free Local AI</b><br/>
-        <i>React • Node.js • Express • SQLite • SSE • Ollama</i>
-      </p>
-      <p>
-        A self-hosted, privacy-first conversational AI workspace that runs locally with zero subscription costs.
-      </p>
-      <ul>
-        <li><b>Persistent Memory:</b> Robust SQLite database for thread persistence and historical context retrieval.</li>
-        <li><b>Real-Time Streaming:</b> Low-latency Server-Sent Events (SSE) providing fluid word-by-word text rendering.</li>
-        <li><b>Local LLM Inference:</b> Direct integration with Ollama (Llama 3, Mistral, DeepSeek) for 100% offline, free AI.</li>
-      </ul>
-      <p align="center">
-        <a href="https://github.com/layyzee/chatgpt-web"><b>⭐ View Source</b></a>
-      </p>
+      <h4><a href="https://github.com/layyzee/slotcraft">SlotCraft Queue SaaS</a> · <sub>Next.js · node:sqlite</sub></h4>
+      <p>Zero-cloud-cost clinic queue &amp; appointment platform with live token tracking, waiting-room TV mode, and 80mm thermal slip printing.</p>
+      <a href="https://github.com/layyzee/slotcraft">Source</a>
     </td>
   </tr>
 
@@ -212,49 +137,42 @@ While traditional agile delivery relies heavily on static boards and manual cere
 
   <!-- ROW 4: Agile Ceremony Accelerators -->
   <tr>
-    <td colspan="2" valign="top">
-      <h3 align="center">🃏 Agile Ceremony Suite: PIPlanner & SprintPoker</h3>
-      <p align="center">
-        <b>Purpose-Built Real-Time Ceremony Accelerators</b><br/>
-        <i>React • Real-Time State Sync • Tailwind CSS</i>
-      </p>
-      <p align="center">
-        Dedicated, lightweight ceremony tools designed to streamline distributed team events. 
-        <b><a href="https://github.com/layyzee/PIPlanner">PIPlanner</a></b> enables cross-team Program Increment dependency mapping and feature capacity tracking, while 
-        <b><a href="https://github.com/layyzee/SprintPoker">SprintPoker</a></b> delivers zero-latency synchronized Fibonacci estimation with private voting and instant consensus revelation.
-      </p>
+    <td width="50%" valign="top">
+      <h4><a href="https://balagpt.onrender.com">BalaGPT</a> · <sub>Node 22 · Llama-3.3 70B</sub></h4>
+      <p>Local-first AI assistant with SSE streaming, SQLite persistence, and multi-page PDF extraction.</p>
+      <a href="https://balagpt.onrender.com">Live App</a> · <a href="https://github.com/layyzee/chatgpt-web">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://layyzee.github.io/sai-satcharitra-reader/">Sri Sai Satcharitra Reader</a> · <sub>PWA · Android</sub></h4>
+      <p>100% offline 51-chapter reader with synthesized Web Audio Tanpura meditation drone and Wi-Fi sync.</p>
+      <a href="https://layyzee.github.io/sai-satcharitra-reader/">Live PWA</a> · <a href="https://github.com/layyzee/sai-satcharitra-reader">Source</a>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Tech Stack & Engineering Arsenal
+### Core Stack
+
+- **Agile & Governance:** Scrum (CSM®), SAFe® 6.0 (SSM), Kanban, Scrum of Scrums, PI Planning, DORA Metrics, CFD, RAID Logs, DoR/DoD Automation
+- **Tools & Telemetry:** Jira (JQL, Automation Rules), Azure DevOps (Boards & Pipelines), Power BI, Confluence, Miro, FigJam
+- **Engineering:** React.js, Next.js, TypeScript, Node.js, SQLite, Tailwind CSS, AWS (S3, Amplify, ECS), CI/CD
+
+---
+
+### GitHub Activity
 
 <div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=layyzee&show_icons=true&include_all_commits=true&count_private=true&bg_color=0F0F18&title_color=E5DCBD&icon_color=177354&text_color=D6E0EA&border_color=33455B" alt="Balaji Palani GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=layyzee&layout=compact&langs_count=6&bg_color=0F0F18&title_color=E5DCBD&text_color=D6E0EA&border_color=33455B" alt="Top Languages" />
+</div>
 
-| Domain | Tools & Technologies |
-|:---|:---|
-| **Agile & Delivery Leadership** | ![Scrum](https://img.shields.io/badge/Scrum_(CSM®)-0078D7?style=flat-square&logo=scrumalliance&logoColor=white) ![SAFe 6](https://img.shields.io/badge/SAFe®_6_SSM-0052CC?style=flat-square) ![Jira](https://img.shields.io/badge/Jira_Automation-0052CC?style=flat-square&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white) ![Sprint Planning](https://img.shields.io/badge/Sprint_Planning-F39C12?style=flat-square) ![Agile Retros](https://img.shields.io/badge/Agile_Retrospectives-10B981?style=flat-square) ![INVEST Stories](https://img.shields.io/badge/INVEST_User_Stories-8B5CF6?style=flat-square) |
-| **Frontend & Canvas** | ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v3-38B2D8?style=flat-square&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/Vite_5-646CFF?style=flat-square&logo=vite&logoColor=white) ![Canvas API](https://img.shields.io/badge/HTML5_Canvas_API-E34F26?style=flat-square&logo=html5&logoColor=white) ![Lucide](https://img.shields.io/badge/Lucide_Icons-F56565?style=flat-square) |
-| **Backend & Real-Time** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets_ws-010101?style=flat-square&logo=socketdotio&logoColor=white) ![SSE](https://img.shields.io/badge/Server--Sent_Events-4F46E5?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square) |
-| **AI & Reverse Engineering** | ![DeepSeek Harness](https://img.shields.io/badge/DeepSeek_Harness-0EA5E9?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama_(Local_LLMs)-000000?style=flat-square&logo=ollama&logoColor=white) ![OpenRouter](https://img.shields.io/badge/OpenRouter_Gateway-6366F1?style=flat-square) ![REA MCP](https://img.shields.io/badge/REA_Toolkit_(220+_Tools)-10B981?style=flat-square) ![Multi-Agent](https://img.shields.io/badge/Multi--Agent_Swarms-EC4899?style=flat-square) |
-| **Data & Persistence** | ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white) ![LocalStorage](https://img.shields.io/badge/LocalStorage_Sync-FFA500?style=flat-square) ![RFC 4180 CSV](https://img.shields.io/badge/RFC_4180_CSV-16A34A?style=flat-square) |
-| **DevOps & Cloud** | ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-
+<div align="center">
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=layyzee&background=0F0F18&border=33455B&stroke=33455B&ring=177354&fire=E5DCBD&currStreakLabel=E5DCBD&sideLabels=D6E0EA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=D6E0EA" alt="GitHub Streak" />
 </div>
 
 ---
-
-### 🔬 Currently In The Lab
-
-- 🧩 **Forensic Native Analysis:** Deconstructing Electron and ARM64 Mach-O bundles using REA's MCP protocol to map IPC boundaries.
-- 🤖 **Autonomous Multi-Agent Swarms:** Designing local AI coordinator agents that run 100% free with local Ollama and OpenRouter fallback.
-- ⚡ **Zero-Anchoring Agile Systems:** Extending BalaBoard with real-time audio rooms and live semantic clustering of retrospective cards.
-
----
-
-### 📊 GitHub Activity & Metrics
 
 <div align="center">
 
