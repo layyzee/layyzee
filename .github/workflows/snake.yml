@@ -1,0 +1,113 @@
+name: Update contribution snake
+
+on:
+  schedule:
+    # Mondays 03:00 UTC (08:30 IST)
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate snake from real contribution calendar
+        run: |
+          python3 - <<'PYEOF'
+          #!/usr/bin/env python3
+          """Regenerate assets/snake.svg from layyzee's real GitHub contribution calendar.
+
+          Run weekly by .github/workflows/snake.yml. No third-party actions or tokens:
+          reads the public contributions page and writes an animated SMIL SVG.
+          """
+          import re
+          import urllib.request
+
+          USER = "layyzee"
+          FONT = 'font-family="Segoe UI, Helvetica, Arial, sans-serif"'
+          MONO = 'font-family="JetBrains Mono, Consolas, Menlo, monospace"'
+
+          req = urllib.request.Request(
+              f"https://github.com/users/{USER}/contributions",
+              headers={"User-Agent": "Mozilla/5.0 (snake-readme-bot)"},
+          )
+          raw = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+
+          m = re.search(r'js-contribution-activity-description"[^>]*>\s*([\d,]+)\s+contribution', raw)
+          total = m.group(1) if m else "?"
+          cells = {}
+          for _date, row, col, level in re.findall(
+              r'data-date="([\d-]+)" id="contribution-day-component-(\d+)-(\d+)" data-level="(\d)"', raw
+          ):
+              cells[(int(row), int(col))] = int(level)
+          if not cells:
+              raise SystemExit("No contribution cells found; refusing to overwrite snake.svg")
+
+          rows = max(r for r, _ in cells) + 1
+          cols = max(c for _, c in cells) + 1
+          CELL, GAP, X0, Y0 = 13, 3.5, 26, 58
+          W = int(X0 * 2 + cols * (CELL + GAP))
+          H = int(Y0 + rows * (CELL + GAP) + 26)
+          colors = ["#131c2e", "#134e4a", "#0f766e", "#14b8a6", "#5eead4"]
+
+          order = []
+          for r in range(rows):
+              rng = range(cols) if r % 2 == 0 else range(cols - 1, -1, -1)
+              for c in rng:
+                  order.append((r, c))
+          pos = {rc: i for i, rc in enumerate(order)}
+          SDUR = 26.0
+
+          cell_svg = ""
+          for (r, c), lvl in sorted(cells.items()):
+              x = X0 + c * (CELL + GAP)
+              y = Y0 + r * (CELL + GAP)
+              if lvl > 0:
+                  t = pos[(r, c)] / len(order)
+                  cell_svg += f"""<rect x="{x:.1f}" y="{y:.1f}" width="{CELL}" height="{CELL}" rx="3" fill="{colors[lvl]}">
+                <animate attributeName="opacity" values="1;1;0.12;0.12;1" keyTimes="0;{t:.3f};{min(t + 0.004, 0.97):.3f};0.97;1" dur="{SDUR}s" repeatCount="indefinite"/>
+              </rect>"""
+              else:
+                  cell_svg += f'<rect x="{x:.1f}" y="{y:.1f}" width="{CELL}" height="{CELL}" rx="3" fill="{colors[0]}"/>'
+
+          path_d = "M " + " L ".join(
+              f"{X0 + c * (CELL + GAP) + CELL / 2:.1f},{Y0 + r * (CELL + GAP) + CELL / 2:.1f}" for (r, c) in order
+          )
+          snake_parts = ""
+          for k in range(7, -1, -1):
+              r = 4.5 + (7 - k) * 0.55
+              op = 0.35 + (7 - k) * 0.09
+              begin = -k * (SDUR / len(order))
+              snake_parts += f"""<circle r="{r:.1f}" fill="#2dd4bf" opacity="{op:.2f}">
+              <animateMotion dur="{SDUR}s" begin="{begin:.2f}s" repeatCount="indefinite" path="{path_d}"/>
+            </circle>"""
+
+          svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+            <rect width="{W}" height="{H}" rx="16" fill="#070d1a"/>
+            <text x="26" y="36" font-size="17" font-weight="800" fill="#f8fafc" {FONT}>{total} contributions in the last year</text>
+            <text x="{W - 26}" y="36" text-anchor="end" font-size="13" fill="#64748b" {MONO}>the snake eats the green ones</text>
+            {cell_svg}
+            {snake_parts}
+          </svg>"""
+
+          with open("assets/snake.svg", "w") as f:
+              f.write(svg)
+          print(f"snake.svg regenerated: {total} contributions, {rows}x{cols} grid")
+          PYEOF
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake.svg
+          if git diff --cached --quiet; then
+            echo "Snake unchanged, nothing to commit."
+          else
+            git commit -m "Update contribution snake"
+            git push
+          fi
