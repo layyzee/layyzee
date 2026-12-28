@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="320" viewBox="0 0 980 320">
+  <rect width="980" height="320" rx="16" fill="#070d1a" stroke="#1e293b"/>
+  <rect x="0" y="0" width="980" height="42" rx="16" fill="#0f172a"/>
+  <circle cx="28" cy="21" r="7" fill="#ef4444"/><circle cx="52" cy="21" r="7" fill="#f59e0b"/><circle cx="76" cy="21" r="7" fill="#22c55e"/>
+  <text x="490" y="27" text-anchor="middle" font-size="13" fill="#64748b" font-family="JetBrains Mono, Consolas, Menlo, monospace">balaji@balaji-os: ~/squads</text>
+  
+    <text x="36" y="86" font-size="16.5" fill="#5eead4" font-weight="700" font-family="JetBrains Mono, Consolas, Menlo, monospace" opacity="1">$ whoami
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.029;0.054;0.93;1" dur="14.0s" repeatCount="indefinite"/>
+    </text>
+    <text x="36" y="116" font-size="16.5" fill="#e2e8f0"  font-family="JetBrains Mono, Consolas, Menlo, monospace" opacity="1">Balaji — Scrum Master who still reads the code, and ships his own tools.
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.111;0.136;0.93;1" dur="14.0s" repeatCount="indefinite"/>
+    </text>
+    <text x="36" y="146" font-size="16.5" fill="#5eead4" font-weight="700" font-family="JetBrains Mono, Consolas, Menlo, monospace" opacity="1">$ status --now
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.193;0.218;0.93;1" dur="14.0s" repeatCount="indefinite"/>
+    </text>
+    <text x="36" y="176" font-size="16.5" fill="#e2e8f0"  font-family="JetBrains Mono, Consolas, Menlo, monospace" opacity="1">Jira administration (ACP-120 path) · Growing toward Agile Coach
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.275;0.300;0.93;1" dur="14.0s" repeatCount="indefinite"/>
+    </text>
+    <text x="36" y="206" font-size="16.5" fill="#e2e8f0"  font-family="JetBrains Mono, Consolas, Menlo, monospace" opacity="1">Building live, free-tier products for real squad problems.
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.357;0.382;0.93;1" dur="14.0s" repeatCount="indefinite"/>
+    </text>
+    <text x="36" y="236" font-size="16.5" fill="#5eead4" font-weight="700" font-family="JetBrains Mono, Consolas, Menlo, monospace" opacity="1">$ philosophy
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.439;0.464;0.93;1" dur="14.0s" repeatCount="indefinite"/>
+    </text>
+    <text x="36" y="266" font-size="16.5" fill="#fde68a"  font-family="JetBrains Mono, Consolas, Menlo, monospace" opacity="1">"Flow over theatre. Unblock people first — metrics follow."
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.521;0.546;0.93;1" dur="14.0s" repeatCount="indefinite"/>
+    </text>
+  <rect x="36" y="284" width="11" height="19" fill="#5eead4">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

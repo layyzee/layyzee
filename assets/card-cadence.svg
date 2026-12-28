@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="150" viewBox="0 0 560 150">
+  <defs>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="0.5" stop-color="#5eead4">
+        <animate attributeName="offset" values="0.05;0.95;0.05" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.12" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="556" height="146" rx="18" fill="#0b1120" stroke="url(#bd)" stroke-width="2.5"/>
+  <rect x="2" y="2" width="556" height="146" rx="18" fill="url(#glow)"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.2s" repeatCount="indefinite"/>
+    <rect x="28" y="40" width="70" height="70" rx="18" fill="#7c3aed"/>
+    <text x="63" y="88" text-anchor="middle" font-size="34" font-weight="800" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif">C</text>
+  </g>
+  <text x="122" y="62" font-size="25" font-weight="800" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif">Cadence</text>
+  <text x="122" y="92" font-size="16" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif">Real-time retrospectives: private until</text>
+  <text x="122" y="116" font-size="16" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif">reveal, voting, action items.</text>
+  <g>
+    <circle cx="466" cy="42" r="5" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="478" y="48" font-size="14" font-weight="800" fill="#4ade80" font-family="Segoe UI, Helvetica, Arial, sans-serif">LIVE ↗</text>
+  </g>
+</svg>

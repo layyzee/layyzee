@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="215" viewBox="0 0 1010 215">
+  <rect width="1010" height="215" rx="18" fill="#070d1a"/>
+  <path id="track" d="M 130 92 L 880 92 C 960 92, 960 30, 880 30 L 130 30 C 50 30, 50 92, 130 92 Z"
+        fill="none" stroke="#134e4a" stroke-width="2.5" stroke-dasharray="7 8">
+    <animate attributeName="stroke-dashoffset" values="0;-60" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+  
+    <g>
+      <circle cx="130" cy="92" r="42" fill="#0f172a" stroke="#0d9488" stroke-width="2.5">
+        <animate attributeName="r" values="42;47;42" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="130" y="104" text-anchor="middle" font-size="30" fill="#0d9488" font-family="Segoe UI, Helvetica, Arial, sans-serif">◎</text>
+      <text x="130" y="168" text-anchor="middle" font-size="19" font-weight="800" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif">Observe</text>
+      <text x="130" y="192" text-anchor="middle" font-size="14" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif">squad friction</text>
+    </g>
+    <g>
+      <circle cx="380" cy="92" r="42" fill="#0f172a" stroke="#7c3aed" stroke-width="2.5">
+        <animate attributeName="r" values="42;47;42" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="380" y="104" text-anchor="middle" font-size="30" fill="#7c3aed" font-family="Segoe UI, Helvetica, Arial, sans-serif">⚒</text>
+      <text x="380" y="168" text-anchor="middle" font-size="19" font-weight="800" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif">Build</text>
+      <text x="380" y="192" text-anchor="middle" font-size="14" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif">a small tool</text>
+    </g>
+    <g>
+      <circle cx="630" cy="92" r="42" fill="#0f172a" stroke="#2563eb" stroke-width="2.5">
+        <animate attributeName="r" values="42;47;42" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="630" y="104" text-anchor="middle" font-size="30" fill="#2563eb" font-family="Segoe UI, Helvetica, Arial, sans-serif">➤</text>
+      <text x="630" y="168" text-anchor="middle" font-size="19" font-weight="800" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif">Ship</text>
+      <text x="630" y="192" text-anchor="middle" font-size="14" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif">it live</text>
+    </g>
+    <g>
+      <circle cx="880" cy="92" r="42" fill="#0f172a" stroke="#d97706" stroke-width="2.5">
+        <animate attributeName="r" values="42;47;42" dur="2.4s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="880" y="104" text-anchor="middle" font-size="30" fill="#d97706" font-family="Segoe UI, Helvetica, Arial, sans-serif">↗</text>
+      <text x="880" y="168" text-anchor="middle" font-size="19" font-weight="800" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif">Learn</text>
+      <text x="880" y="192" text-anchor="middle" font-size="14" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif">from real use</text>
+    </g>
+  <circle r="8" fill="#5eead4">
+    <animateMotion dur="7s" repeatCount="indefinite">
+      <mpath href="#track"/>
+    </animateMotion>
+  </circle>
+  <circle r="15" fill="#5eead4" opacity="0.25">
+    <animateMotion dur="7s" repeatCount="indefinite">
+      <mpath href="#track"/>
+    </animateMotion>
+  </circle>
+</svg>
