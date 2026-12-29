@@ -38,7 +38,7 @@ Everything below is real, clickable, and running on **₹0 free tiers** — a co
 
 <br/>
 
-- **SlotCraft** — clinic queue & token system for local clinics around Mumbai · [Code](https://github.com/layyzee/slotcraft)
+- **SlotCraft** — clinic queue & token system for local clinics around Mumbai · [Live](https://slotcraft-eight.vercel.app) · [Code](https://github.com/layyzee/slotcraft)
 - **Scrum Master Career Portal** — the hub SpecForge lives in · [Code](https://github.com/layyzee/scrum-master-career-portal)
 - Plus a trail of React experiments from where it all started, back in 2021.
 
