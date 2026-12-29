@@ -29,7 +29,7 @@ Everything below is real, clickable, and running on **₹0 free tiers** — a co
 | [![Flow Pulse](assets/card-flow.svg)](https://flow-pulse-one.vercel.app) | [![SpecForge](assets/card-specforge.svg)](https://layyzee.github.io/scrum-master-career-portal/specforge/) |
 | [![LocalMind AI](assets/card-localmind.svg)](https://balagpt.onrender.com) | [![Sai Satcharitra Reader](assets/card-sai.svg)](https://layyzee.github.io/sai-satcharitra-reader/) |
 
-**Code:** [Apex Agile](https://github.com/layyzee/apex-agile) · [Cadence](https://github.com/layyzee/balaboard) · [Flow Pulse](https://github.com/layyzee/flow-pulse) · [LocalMind AI](https://github.com/layyzee/chatgpt-web) · [Sai Reader](https://github.com/layyzee/sai-satcharitra-reader) · [Balaji OS](https://github.com/layyzee/layyzee.github.io)
+**Code:** [Apex Agile](https://github.com/layyzee/apex-agile) · [Cadence](https://github.com/layyzee/cadence) · [Flow Pulse](https://github.com/layyzee/flow-pulse) · [LocalMind AI](https://github.com/layyzee/localmind-ai) · [Sai Reader](https://github.com/layyzee/sai-satcharitra-reader) · [Balaji OS](https://github.com/layyzee/layyzee.github.io)
 
 </div>
 
